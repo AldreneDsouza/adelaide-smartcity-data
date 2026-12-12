@@ -1,0 +1,91 @@
+{
+  "ingested_at_utc": "20261212T184959Z",
+  "source": "Adelaide Metro GTFS Realtime Vehicle Positions",
+  "vehicle_count": 6,
+  "vehicles": [
+    {
+      "entity_id": "V9456281073",
+      "vehicle_id": "1073",
+      "vehicle_label": "1073",
+      "trip_id": "945628",
+      "route_id": "N224",
+      "direction_id": 1,
+      "latitude": -34.625457763671875,
+      "longitude": 138.7364044189453,
+      "bearing": 34.2400016784668,
+      "speed": 13.5,
+      "stop_id": null,
+      "timestamp": 1797101379
+    },
+    {
+      "entity_id": "V11369501145",
+      "vehicle_id": "1145",
+      "vehicle_label": "1145",
+      "trip_id": "1136950",
+      "route_id": "J1A",
+      "direction_id": 0,
+      "latitude": -34.93224334716797,
+      "longitude": 138.56329345703125,
+      "bearing": 266.6700134277344,
+      "speed": 12.699999809265137,
+      "stop_id": null,
+      "timestamp": 1797101382
+    },
+    {
+      "entity_id": "V11369811154",
+      "vehicle_id": "1154",
+      "vehicle_label": "1154",
+      "trip_id": "1136981",
+      "route_id": "J1T",
+      "direction_id": 1,
+      "latitude": -34.924373626708984,
+      "longitude": 138.59866333007812,
+      "bearing": 87.05000305175781,
+      "speed": 10.899999618530273,
+      "stop_id": null,
+      "timestamp": 1797101377
+    },
+    {
+      "entity_id": "V9456551997",
+      "vehicle_id": "1997",
+      "vehicle_label": "1997",
+      "trip_id": "945655",
+      "route_id": "N30",
+      "direction_id": 1,
+      "latitude": -34.884620666503906,
+      "longitude": 138.49159240722656,
+      "bearing": 0.4699999988079071,
+      "speed": 12.199999809265137,
+      "stop_id": null,
+      "timestamp": 1797101375
+    },
+    {
+      "entity_id": "V10903802606",
+      "vehicle_id": "2606",
+      "vehicle_label": "2606",
+      "trip_id": "1090380",
+      "route_id": "N721",
+      "direction_id": 1,
+      "latitude": -35.14269256591797,
+      "longitude": 138.46994018554688,
+      "bearing": 223.85000610351562,
+      "speed": 7.5,
+      "stop_id": null,
+      "timestamp": 1797101375
+    },
+    {
+      "entity_id": "V11754253209",
+      "vehicle_id": "3209",
+      "vehicle_label": "3209",
+      "trip_id": "1175425",
+      "route_id": "N801",
+      "direction_id": 1,
+      "latitude": -35.01467514038086,
+      "longitude": 138.73545837402344,
+      "bearing": 129.0,
+      "speed": 0.0,
+      "stop_id": null,
+      "timestamp": 1797101371
+    }
+  ]
+}
