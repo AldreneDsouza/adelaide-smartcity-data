@@ -1,0 +1,63 @@
+{
+  "ingested_at_utc": "20261216T145244Z",
+  "source": "Adelaide Metro GTFS Realtime Vehicle Positions",
+  "vehicle_count": 4,
+  "vehicles": [
+    {
+      "entity_id": "V1184645201",
+      "vehicle_id": "201",
+      "vehicle_label": "201",
+      "trip_id": "1184645",
+      "route_id": "GLNELG",
+      "direction_id": 1,
+      "latitude": -34.980384826660156,
+      "longitude": 138.5121307373047,
+      "bearing": 87.62999725341797,
+      "speed": 1.0,
+      "stop_id": null,
+      "timestamp": 1797432752
+    },
+    {
+      "entity_id": "V9246983114",
+      "vehicle_id": "3114",
+      "vehicle_label": "3114",
+      "trip_id": "924698",
+      "route_id": "OUTHA",
+      "direction_id": 0,
+      "latitude": -34.892738342285156,
+      "longitude": 138.5581817626953,
+      "bearing": 132.9600067138672,
+      "speed": 12.100000381469727,
+      "stop_id": null,
+      "timestamp": 1797432745
+    },
+    {
+      "entity_id": "V6837053130",
+      "vehicle_id": "3130",
+      "vehicle_label": "3130",
+      "trip_id": "683705",
+      "route_id": "BEL",
+      "direction_id": 0,
+      "latitude": -34.925010681152344,
+      "longitude": 138.5802459716797,
+      "bearing": 351.7799987792969,
+      "speed": 6.300000190734863,
+      "stop_id": null,
+      "timestamp": 1797432749
+    },
+    {
+      "entity_id": "V6839724019",
+      "vehicle_id": "4019",
+      "vehicle_label": "4019",
+      "trip_id": "683972",
+      "route_id": "SEAFRD",
+      "direction_id": 0,
+      "latitude": -34.943790435791016,
+      "longitude": 138.58309936523438,
+      "bearing": 184.1300048828125,
+      "speed": 0.0,
+      "stop_id": null,
+      "timestamp": 1797432753
+    }
+  ]
+}
