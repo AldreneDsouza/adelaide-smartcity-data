@@ -1,0 +1,35 @@
+{
+  "ingested_at_utc": "20261227T145642Z",
+  "source": "Adelaide Metro GTFS Realtime Vehicle Positions",
+  "vehicle_count": 2,
+  "vehicles": [
+    {
+      "entity_id": "V9251823120",
+      "vehicle_id": "3120",
+      "vehicle_label": "3120",
+      "trip_id": "925182",
+      "route_id": "OUTHA",
+      "direction_id": 1,
+      "latitude": -34.88282775878906,
+      "longitude": 138.5453338623047,
+      "bearing": 133.49000549316406,
+      "speed": 11.899999618530273,
+      "stop_id": null,
+      "timestamp": 1798383391
+    },
+    {
+      "entity_id": "V6838243138",
+      "vehicle_id": "3138",
+      "vehicle_label": "3138",
+      "trip_id": "683824",
+      "route_id": "BEL",
+      "direction_id": 0,
+      "latitude": -34.98378372192383,
+      "longitude": 138.61114501953125,
+      "bearing": 4.380000114440918,
+      "speed": 4.199999809265137,
+      "stop_id": null,
+      "timestamp": 1798383386
+    }
+  ]
+}
